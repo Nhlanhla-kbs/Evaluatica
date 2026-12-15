@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import pkg from 'pg';
 import dotenv from 'dotenv';
 
@@ -24,3 +25,6 @@ pool.connect()    .then(() => {
     });
 
 export default pool;
+=======
+import pkg from
+>>>>>>> c30e86007fab999dad5fa00bd87e6c369eb9cb4b
